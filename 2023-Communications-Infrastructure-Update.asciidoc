@@ -4,7 +4,16 @@ This page is written in Asciidoc because we want to be able to do tables for com
 Our current infrastructure consists of the following:
 
 * HTTP Service
-** Static pages (members list, meetings page
+** Static pages
+*** Members list
+*** Meetings page
+*** Homes for each Workgroup
+**** Workgroup Info
+**** Draft documents
+**** Approved documents
+*** Special topic pages
+**** IPP Everywhere
+**** 3D printing
 ** Dynamo system (PHP + database + website user accounts) for dynamic content
 *** Approved document errata reporting system
 *** IPP Everywhere certification registry
@@ -28,3 +37,20 @@ Our current infrastructure consists of the following:
 ** Archives of earlier mailing list traffic
 * Git source code service
 ** Hosted on GitHub and not reason to move this
+
+== Requirements
+* Website
+** Basic PWG organization information: officers, members, workgroup homepages
+* Document management
+** Approved documents
+** Draft document management
+** Errata (bug) reporting for each document
+* FTP site
+** Legacy FTP URL document access
+* Email
+** Role-based email addresses
+*** Forwarding
+*** Webmail
+*** IMAP
+
+
