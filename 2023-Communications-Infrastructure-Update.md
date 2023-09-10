@@ -40,6 +40,9 @@ Our current infrastructure consists of the following:
 
 
 ## Requirements
+* pwg.org domain
+   * Registration
+   * Subdomains
 * Website
    * Basic PWG organization information: About page, Officers, Meetings, Members & How to Join
       * Easy to edit (HTML, Markdown, web-based tools)
@@ -69,8 +72,26 @@ Our current infrastructure consists of the following:
 * Account Management
    * Single account for all services? Or separate accounts for each?
    * Member accounts vs. non-member accounts?
-
-
+* Teleconferencing
+   * Integration with above infrastructure?
+* Other services / infrastructure we don't have currently
+   * Instant messaging / chat
+   * Calendar
+   
+## Solutions Options
+* PWG Linode VM
+   * Current System
+   * Maintained by Mike
+* ICDSoft
+   * Web hosting provider
+   * Smith has used them with other orgs for a while (> 10 years)
+* GitHub Pages
+   * Host pages using GitHub's website hosting system
+   * Other facilities may be needed to cover other communications requirements
+      * FTP legacy file server access?
+      * Email hosting?
+      * Mailing list hosting?
+      
 ## Requirements & Solutions Comparison
 
 ### Website
@@ -93,10 +114,44 @@ Our current infrastructure consists of the following:
 | Anonymous FTP                     |                                       |                      | ???              |
 | Authenticated access              |                                       |                      | ???              |
 | FTPS (FTP over TLS) support       |                                       |                      | ???              |
+| Legacy Document Access            |                                       |                      | ???              |
+
+
+### Email
+
+| Requirements - Document Management           | Current Site                          | ICDSoft              | GitHub Pages     |
+|----------------------------------------------|---------------------------------------|----------------------|------------------|
 | Static Web Pages - easy to edit              |                                       |                      | ???              |
 | Static Web Pages - easy to edit              |                                       |                      | ???              |
+
+
+### Mailing Lists
+
+| Requirements - Document Management           | Current Site                          | ICDSoft              | GitHub Pages     |
+|----------------------------------------------|---------------------------------------|----------------------|------------------|
 | Static Web Pages - easy to edit              |                                       |                      | ???              |
 | Static Web Pages - easy to edit              |                                       |                      | ???              |
+
+
+### Document Management
+
+| Requirements - Document Management           | Current Site                          | ICDSoft              | GitHub Pages     |
+|----------------------------------------------|---------------------------------------|----------------------|------------------|
 | Static Web Pages - easy to edit              |                                       |                      | ???              |
+| Static Web Pages - easy to edit              |                                       |                      | ???              |
+
+
+### Account Management
+
+| Requirements - Document Management           | Current Site                          | ICDSoft              | GitHub Pages     |
+|----------------------------------------------|---------------------------------------|----------------------|------------------|
+| Static Web Pages - easy to edit              |                                       |                      | ???              |
+| Static Web Pages - easy to edit              |                                       |                      | ???              |
+
+
+### Teleconferencing
+
+| Requirements - Document Management           | Current Site                          | ICDSoft              | GitHub Pages     |
+|----------------------------------------------|---------------------------------------|----------------------|------------------|
 | Static Web Pages - easy to edit              |                                       |                      | ???              |
 | Static Web Pages - easy to edit              |                                       |                      | ???              |
