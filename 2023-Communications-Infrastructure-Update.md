@@ -42,6 +42,8 @@ Our current infrastructure consists of the following:
 ## Requirements
 * Website
    * Basic PWG organization information: About page, Officers, Meetings, Members & How to Join
+      * Easy to edit (HTML, Markdown, web-based tools)
+      * Portable
    * Workgroup homepages
       * About
       * Approved documents
@@ -57,6 +59,7 @@ Our current infrastructure consists of the following:
       * Subscribe / Unsubscribe with captcha
       * Archives
 * Document management
+   * User-based access control - we use a shared credential currently
    * Approved documents publication
       * Also via "public" HTTP URLs
    * Draft document management
@@ -68,4 +71,32 @@ Our current infrastructure consists of the following:
    * Member accounts vs. non-member accounts?
 
 
+## Requirements & Solutions Comparison
 
+### Website
+
+| Requirements - Website                         | Current Site                          | ICDSoft              | GitHub Pages     |
+|------------------------------------------------|---------------------------------------|----------------------|------------------|
+| Static Web Pages - technology                  | HTML 4 with some format tricks (tabs) | Same as Current Site | ???              |
+| Static Web Pages - Edit method                 | Open source via FTP, Edit & re-upload | Same as Current Site | ???              |
+| Static Web Pages - easy to edit?               | Sort of?                              | Same as Current Site | ???              |
+| Static Web Pages - portable markup / source    | Yes                                   | Yes                  | ???              |
+| Workgroup homepages - technology               | HTML 4 with some format tricks (tabs) | Same as Current Site | ???              |
+| Workgroup homepages - Edit method              | Open source via FTP, Edit & re-upload | Same as Current Site | ???              |
+| Workgroup homepages - easy to edit?            | Sort of?                              | Same as Current Site | ???              |
+| Workgroup homepages - portable markup / source | Yes                                   | Yes                  | ???              |
+
+### FTP Site
+
+| Requirements - FTP Site                      | Current Site                          | ICDSoft              | GitHub Pages     |
+|----------------------------------------------|---------------------------------------|----------------------|------------------|
+| Anonymous FTP                     |                                       |                      | ???              |
+| Authenticated access              |                                       |                      | ???              |
+| FTPS (FTP over TLS) support       |                                       |                      | ???              |
+| Static Web Pages - easy to edit              |                                       |                      | ???              |
+| Static Web Pages - easy to edit              |                                       |                      | ???              |
+| Static Web Pages - easy to edit              |                                       |                      | ???              |
+| Static Web Pages - easy to edit              |                                       |                      | ???              |
+| Static Web Pages - easy to edit              |                                       |                      | ???              |
+| Static Web Pages - easy to edit              |                                       |                      | ???              |
+| Static Web Pages - easy to edit              |                                       |                      | ???              |
