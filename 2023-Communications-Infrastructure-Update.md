@@ -96,54 +96,61 @@ Our current infrastructure consists of the following:
 
 ### Website
 
-| Requirements - Website                         | Current Site                          | ICDSoft              | GitHub Pages     |
-|------------------------------------------------|---------------------------------------|----------------------|------------------|
-| Static Web Pages - technology                  | HTML 4 with some format tricks (tabs) | Same as Current Site | ???              |
-| Static Web Pages - Edit method                 | Open source via FTP, Edit & re-upload | Same as Current Site | ???              |
-| Static Web Pages - easy to edit?               | Sort of?                              | Same as Current Site | ???              |
-| Static Web Pages - portable markup / source    | Yes                                   | Yes                  | ???              |
-| Workgroup homepages - technology               | HTML 4 with some format tricks (tabs) | Same as Current Site | ???              |
-| Workgroup homepages - Edit method              | Open source via FTP, Edit & re-upload | Same as Current Site | ???              |
-| Workgroup homepages - easy to edit?            | Sort of?                              | Same as Current Site | ???              |
-| Workgroup homepages - portable markup / source | Yes                                   | Yes                  | ???              |
+| Requirements - Website                         | Current System                        | ICDSoft              | GitHub Pages  |
+|------------------------------------------------|---------------------------------------|----------------------|---------------|
+| Static Web Pages - technology                  | HTML 4 with some format tricks (tabs) | Same as Current Site | ???           |
+| Static Web Pages - Edit method                 | Open source via FTP, Edit & re-upload | Same as Current Site | ???           |
+| Static Web Pages - easy to edit?               | Sort of?                              | Same as Current Site | ???           |
+| Static Web Pages - portable markup / source    | Yes                                   | Yes                  | ???           |
+| Workgroup homepages - technology               | HTML 4 with some format tricks (tabs) | Same as Current Site | ???           |
+| Workgroup homepages - Edit method              | Open source via FTP, Edit & re-upload | Same as Current Site | ???           |
+| Workgroup homepages - easy to edit?            | Sort of?                              | Same as Current Site | ???           |
+| Workgroup homepages - portable markup / source | Yes                                   | Yes                  | ???           |
+| Dynamic site capability (LAMP or LAMPish)      | Yes                                   | Yes                  | No?           |
+| Local site accounts                            | Yes                                   | Yes                  | GitHub account|
 
 ### FTP Site
 
-| Requirements - FTP Site                      | Current Site                          | ICDSoft              | GitHub Pages     |
-|----------------------------------------------|---------------------------------------|----------------------|------------------|
-| Anonymous FTP                     |                                       |                      | ???              |
-| Authenticated access              |                                       |                      | ???              |
-| FTPS (FTP over TLS) support       |                                       |                      | ???              |
-| Legacy Document Access            |                                       |                      | ???              |
+| Requirements - FTP Site           | Current System | ICDSoft   | GitHub Pages |
+|-----------------------------------|----------------|-----------|--------------|
+| Anonymous FTP                     | Yes            | Yes       | ???          |
+| Authenticated access [1]          | Yes            | Yes       | ???          |
+| Local accounts (FTP only)         | Yes            | Yes       | ???          |
+| FTPS (FTP over TLS) support [1]   | Yes            | ???       | ???          |
 
+[1] If Document Management (requirements below) moves to something other than FTP, then this may not be needed
 
 ### Email
 
-| Requirements - Document Management           | Current Site                          | ICDSoft              | GitHub Pages     |
-|----------------------------------------------|---------------------------------------|----------------------|------------------|
-| Static Web Pages - easy to edit              |                                       |                      | ???              |
-| Static Web Pages - easy to edit              |                                       |                      | ???              |
+| Requirements - Email                          | Current System               | ICDSoft     | GitHub Pages  |
+|-----------------------------------------------|------------------------------|-------------|---------------|
+| Role email addresses for PWG officers         | Yes (private mailing lists)  | Yes         | ???           |
+| Role email addresses for PWG staff & liaisons | Yes (private mailing lists)  | Yes         | ???           |
+| Mail forwarding                               | Yes                          | Yes         | ???           |
+| Webmail access                                | No                           | Yes         | ???           |
+| IMAP / POP access                             | No                           | Yes         | ???           |
 
 
 ### Mailing Lists
 
-| Requirements - Document Management           | Current Site                          | ICDSoft              | GitHub Pages     |
-|----------------------------------------------|---------------------------------------|----------------------|------------------|
-| Static Web Pages - easy to edit              |                                       |                      | ???              |
-| Static Web Pages - easy to edit              |                                       |                      | ???              |
+| Requirements - Mailing Lists                 | Current System  | ICDSoft  | GitHub Pages  |
+|----------------------------------------------|-----------------|----------|---------------|
+| pwg-announce and other general lists         | Yes             | Yes      | ???           |
+| Workgroup mailing lists                      | Yes             | Yes      | ???           |
+| Special purpose lists (ippeveselfcert)       | Yes             | Yes      | ???           |
+| List archives available via web              | Yes             | Yes      | ???           |
 
 
 ### Document Management
 
-| Requirements - Document Management           | Current Site                          | ICDSoft              | GitHub Pages     |
-|----------------------------------------------|---------------------------------------|----------------------|------------------|
-| Static Web Pages - easy to edit              |                                       |                      | ???              |
-| Static Web Pages - easy to edit              |                                       |                      | ???              |
+| Requirements - Document Management           | Current System            | ICDSoft           | GitHub Pages     |
+|----------------------------------------------|---------------------------|-------------------|------------------|
+| Documents available to anyone                | Yes (anonymous FTP, HTTP) |                   | ???              |
 
 
 ### Account Management
 
-| Requirements - Document Management           | Current Site                          | ICDSoft              | GitHub Pages     |
+| Requirements - Account Management            | Current System                        | ICDSoft              | GitHub Pages     |
 |----------------------------------------------|---------------------------------------|----------------------|------------------|
 | Static Web Pages - easy to edit              |                                       |                      | ???              |
 | Static Web Pages - easy to edit              |                                       |                      | ???              |
@@ -151,7 +158,7 @@ Our current infrastructure consists of the following:
 
 ### Teleconferencing
 
-| Requirements - Document Management           | Current Site                          | ICDSoft              | GitHub Pages     |
+| Requirements - Teleconferencing              | Current System                          | ICDSoft              | GitHub Pages     |
 |----------------------------------------------|---------------------------------------|----------------------|------------------|
 | Static Web Pages - easy to edit              |                                       |                      | ???              |
 | Static Web Pages - easy to edit              |                                       |                      | ???              |
