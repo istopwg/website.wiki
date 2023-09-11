@@ -94,6 +94,13 @@ Our current infrastructure consists of the following:
       
 ## Requirements & Solutions Comparison
 
+### Domain Registration
+
+| Requirements - Domain Registration  | Current System                        | ICDSoft                     | GitHub Pages     |
+|-------------------------------------|---------------------------------------|-----------------------------|------------------|
+| pwg.org domain registration         | Network Solution >>> GoDaddy          | Integrated / subcontracted  | ???              |
+| pwg.org subdomains                  | Network Solution >>> GoDaddy          | Integrated / subcontracted  | ???              |
+
 ### Website
 
 | Requirements - Website                         | Current System                        | ICDSoft              | GitHub Pages  |
@@ -143,22 +150,34 @@ Our current infrastructure consists of the following:
 
 ### Document Management
 
-| Requirements - Document Management           | Current System            | ICDSoft           | GitHub Pages     |
-|----------------------------------------------|---------------------------|-------------------|------------------|
-| Documents available to anyone                | Yes (anonymous FTP, HTTP) |                   | ???              |
+| Requirements - Document Management           | Current System            | ICDSoft               | GitHub Pages               |
+|----------------------------------------------|---------------------------|-----------------------|----------------------------|
+| Documents available to anyone                | Anonymous FTP, HTTP       | FTP, HTTP             | HTTP                       |
+| Document revision control                    | PWG Namespace Policy      | PWG Namespace Policy  | git, PWG Namespace Policy  |
+| Document errata reporting / bug reporting    | Yes (Dynamo)              | Yes (Dynamo)          | Yes (GitHub issue tracker) |
 
 
 ### Account Management
 
 | Requirements - Account Management            | Current System                        | ICDSoft              | GitHub Pages     |
 |----------------------------------------------|---------------------------------------|----------------------|------------------|
-| Static Web Pages - easy to edit              |                                       |                      | ???              |
-| Static Web Pages - easy to edit              |                                       |                      | ???              |
+| Per-user accounts - website                  | Yes (Dynamo)                          | Yes (Dynamo)         | Yes (GitHub)     |
+| Per-user accounts - FTP site                 | Not currently                         | Yes                  | No (no FTP)      |
+| Per-user accounts - mailing lists            | Yes (Mailman)                         | Yes (Mailman)         | Yes (GitHub)     |
+| Per-user accounts - website                  | Yes (Dynamo)                          | Yes (Dynamo)         | Yes (GitHub)     |
+| Per-user accounts - website                  | Yes (Dynamo)                          | Yes (Dynamo)         | Yes (GitHub)     |
+| Per-user accounts                            | Yes (Dynamo)                          | Yes (Dynamo)         | Yes (GitHub)     |
+| Per-user accounts                            | Yes (Dynamo)                          | Yes (Dynamo)         | Yes (GitHub)     |
+| Per-user accounts                            | Yes (Dynamo)                          | Yes (Dynamo)         | Yes (GitHub)     |
 
 
 ### Teleconferencing
 
 | Requirements - Teleconferencing              | Current System                          | ICDSoft              | GitHub Pages     |
 |----------------------------------------------|---------------------------------------|----------------------|------------------|
+| Group              |                                       |                      | ???              |
 | Static Web Pages - easy to edit              |                                       |                      | ???              |
-| Static Web Pages - easy to edit              |                                       |                      | ???              |
+
+
+
+
