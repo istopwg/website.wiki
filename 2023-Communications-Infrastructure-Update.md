@@ -163,7 +163,7 @@ Our current infrastructure consists of the following:
 | pwg-announce and other general lists         | Yes             | Yes      | ???           |
 | Workgroup mailing lists                      | Yes             | Yes      | ???           |
 | Special purpose lists (ippeveselfcert)       | Yes             | Yes      | ???           |
-| List archives available via web              | Yes             | Yes      | ???           |
+| List archives available via web              | Yes             | Maybe?   | ???           |
 
 
 ### Document Management
