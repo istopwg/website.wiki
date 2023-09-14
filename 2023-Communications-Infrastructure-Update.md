@@ -3,7 +3,11 @@ This page is written in Markdown.
 ## Current System
 Our current infrastructure consists of the following:
 
+* pwg.org DNS domain
 * HTTP Service
+   * Dynamo for templates + Bootstrap for layout
+      * Bootstrap layout supports responsive layout / responsive design
+      * Dynamo templates reference the Bootstrap layout "elements" and server-side merges the template elements in before returning page content
    * Static pages
       * Members list
       * Meetings page
@@ -42,15 +46,23 @@ Our current infrastructure consists of the following:
 ## Requirements
 * pwg.org domain
    * Registration
-   * Subdomains
-* Website
-   * Basic PWG organization information: About page, Officers, Meetings, Members & How to Join
-      * Easy to edit (HTML, Markdown, web-based tools)
+   * Subdomains?
+* Public Website
+   * Basic PWG organization information pages: About page, Officers, Meetings, Members & How to Join, Special Topics
+      * Easy / easier to edit (HTML, Markdown, web-based tools)
+         * WYSIWYG if possible?
+         * Templating is awkward currently - cannot preview it before "posting" the updates
       * Portable
    * Workgroup homepages
       * About
       * Approved documents
       * Draft documents
+      * References
+   * Dynamic content system (also discussed below)
+      * Errata reporting
+      * Blog / announcements page
+      * User accounts system
+      * Document Management (standards and other PWG Documents) including errata reporting system
 * FTP site
    * Legacy FTP URL document access 
 * Email
@@ -60,15 +72,19 @@ Our current infrastructure consists of the following:
       * IMAP
    * Mailing lists
       * Subscribe / Unsubscribe with captcha
-      * Archives
+      * Archives access
+         * HTTP/HTTPS
+         * Mailing list requests? (may be bad...)
 * Document management
-   * User-based access control - we use a shared credential currently
-   * Approved documents publication
+   * User-based access control - we use a shared credential currently for the FTP site
+   * Approved PWG Documents publication
       * Also via "public" HTTP URLs
-   * Draft document management
+      * Errata reporting system
+      * Log?
+      * Version history?
+   * Draft PWG Document management
       * Document access
       * Commenting etc.
-   * Errata reporting for published documents
 * Account Management
    * Single account for all services? Or separate accounts for each?
    * Member accounts vs. non-member accounts?
@@ -86,6 +102,7 @@ Our current infrastructure consists of the following:
    * Web hosting provider
    * Smith has used them with other orgs for a while (> 10 years)
 * GitHub Pages
+   * With Git + Other Stuff
    * Host pages using GitHub's website hosting system
    * Other facilities may be needed to cover other communications requirements
       * FTP legacy file server access?
@@ -103,18 +120,18 @@ Our current infrastructure consists of the following:
 
 ### Website
 
-| Requirements - Website                         | Current System                        | ICDSoft              | GitHub Pages  |
-|------------------------------------------------|---------------------------------------|----------------------|---------------|
-| Static Web Pages - technology                  | HTML 4 with some format tricks (tabs) | Same as Current Site | ???           |
-| Static Web Pages - Edit method                 | Open source via FTP, Edit & re-upload | Same as Current Site | ???           |
-| Static Web Pages - easy to edit?               | Sort of?                              | Same as Current Site | ???           |
-| Static Web Pages - portable markup / source    | Yes                                   | Yes                  | ???           |
-| Workgroup homepages - technology               | HTML 4 with some format tricks (tabs) | Same as Current Site | ???           |
-| Workgroup homepages - Edit method              | Open source via FTP, Edit & re-upload | Same as Current Site | ???           |
-| Workgroup homepages - easy to edit?            | Sort of?                              | Same as Current Site | ???           |
-| Workgroup homepages - portable markup / source | Yes                                   | Yes                  | ???           |
-| Dynamic site capability (LAMP or LAMPish)      | Yes                                   | Yes                  | No?           |
-| Local site accounts                            | Yes                                   | Yes                  | GitHub account|
+| Requirements - Website                         | Current System                        | ICDSoft              | GitHub Pages        |
+|------------------------------------------------|---------------------------------------|----------------------|---------------------|
+| Static Web Pages - technology                  | HTML 4 with some format tricks (tabs) | Same as Current Site | ???                 |
+| Static Web Pages - Edit method                 | Open source via FTP, Edit & re-upload | Same as Current Site | ???                 |
+| Static Web Pages - easy to edit?               | Sort of?                              | Same as Current Site | ???                 |
+| Static Web Pages - portable markup / source    | Yes                                   | Yes                  | ???                 |
+| Workgroup homepages - technology               | HTML 4 with some format tricks (tabs) | Same as Current Site | ???                 |
+| Workgroup homepages - Edit method              | Open source via FTP, Edit & re-upload | Same as Current Site | ???                 |
+| Workgroup homepages - easy to edit?            | Sort of?                              | Same as Current Site | ???                 |
+| Workgroup homepages - portable markup / source | Yes                                   | Yes                  | ???                 |
+| Dynamic site capability (LAMP or LAMPish)      | Yes                                   | Yes                  | No?                 |
+| Site accounts                                  | Yes - local                           | Yes -  Local         | Yes - GitHub account|
 
 ### FTP Site
 
@@ -163,7 +180,7 @@ Our current infrastructure consists of the following:
 |----------------------------------------------|---------------------------------------|----------------------|------------------|
 | Per-user accounts - website                  | Yes (Dynamo)                          | Yes (Dynamo)         | Yes (GitHub)     |
 | Per-user accounts - FTP site                 | Not currently                         | Yes                  | No (no FTP)      |
-| Per-user accounts - mailing lists            | Yes (Mailman)                         | Yes (Mailman)         | Yes (GitHub)     |
+| Per-user accounts - mailing lists            | Yes (Mailman)                         | Yes (Mailman)        | Yes (GitHub)     |
 | Per-user accounts - website                  | Yes (Dynamo)                          | Yes (Dynamo)         | Yes (GitHub)     |
 | Per-user accounts - website                  | Yes (Dynamo)                          | Yes (Dynamo)         | Yes (GitHub)     |
 | Per-user accounts                            | Yes (Dynamo)                          | Yes (Dynamo)         | Yes (GitHub)     |
@@ -175,7 +192,6 @@ Our current infrastructure consists of the following:
 
 | Requirements - Teleconferencing              | Current System                          | ICDSoft              | GitHub Pages     |
 |----------------------------------------------|---------------------------------------|----------------------|------------------|
-| Group              |                                       |                      | ???              |
 | Static Web Pages - easy to edit              |                                       |                      | ???              |
 
 
