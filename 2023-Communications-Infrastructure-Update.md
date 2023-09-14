@@ -39,6 +39,7 @@ Our current infrastructure consists of the following:
 * Mailing List Service
    * Mailing lists for all workgroups, plus some other special purpose mailing lists
    * Archives of earlier mailing list traffic
+      * Hosted outside the static website and the dynamo dynamic site - config via Apache
 * Git source code service
    * Hosted on GitHub and not reason to move this
 
